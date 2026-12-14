@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 620" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="72" y1="20" x2="806" y2="574" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172548"/>
+      <stop offset=".52" stop-color="#1B2143"/>
+      <stop offset="1" stop-color="#34204D"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="430" y1="434" x2="430" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#403451"/>
+      <stop offset="1" stop-color="#171B32"/>
+    </linearGradient>
+    <linearGradient id="desk" x1="71" y1="443" x2="768" y2="502" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9B684C"/>
+      <stop offset=".5" stop-color="#68485B"/>
+      <stop offset="1" stop-color="#4F4269"/>
+    </linearGradient>
+    <linearGradient id="hoodie" x1="369" y1="290" x2="589" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24283D"/>
+      <stop offset=".5" stop-color="#151A2D"/>
+      <stop offset="1" stop-color="#101525"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="435" y1="182" x2="526" y2="321" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD7B4"/>
+      <stop offset=".62" stop-color="#F0B78F"/>
+      <stop offset="1" stop-color="#D68B76"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="419" y1="132" x2="545" y2="249" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#394259"/>
+      <stop offset=".44" stop-color="#20273B"/>
+      <stop offset="1" stop-color="#111725"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="92" y1="195" x2="287" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B2A48"/>
+      <stop offset="1" stop-color="#101629"/>
+    </linearGradient>
+    <linearGradient id="laptop" x1="405" y1="376" x2="626" y2="491" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3EFFF"/>
+      <stop offset=".58" stop-color="#C9C8E1"/>
+      <stop offset="1" stop-color="#858BA9"/>
+    </linearGradient>
+    <radialGradient id="warmLight" cx="0" cy="0" r="1" gradientTransform="matrix(212 0 0 179 329 325)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5B950" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#F5B950" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientTransform="matrix(226 0 0 159 596 254)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#596CEB" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#596CEB" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7"/>
+      <feOffset dy="7"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="7" y="7" width="846" height="606" rx="28" fill="url(#wall)" stroke="#59648A" stroke-opacity=".62" stroke-width="2"/>
+  <path d="M8 424h844v160a28 28 0 0 1-28 28H36a28 28 0 0 1-28-28V424Z" fill="url(#floor)"/>
+  <path d="M19 421h822v4H19z" fill="#A18BB9" fill-opacity=".54"/>
+  <path d="M55 93h750M35 192h785" stroke="#7481A8" stroke-opacity=".14"/>
+  <path d="M10 421h840" stroke="#E3AB65" stroke-opacity=".28" stroke-width="2"/>
+  <ellipse cx="433" cy="365" rx="415" ry="260" fill="url(#warmLight)"/>
+  <ellipse cx="605" cy="267" rx="240" ry="185" fill="url(#blueGlow)"/>
+  <path d="M27 380h806" stroke="#7C65C8" stroke-opacity=".2" stroke-width="2"/>
+  <path d="M34 395h792" stroke="#45A8E8" stroke-opacity=".12" stroke-width="3"/>
+
+  <!-- Hand-lettered room notes and reminders -->
+  <g stroke="#E2D6C6" stroke-width="2">
+    <rect x="30" y="28" width="186" height="67" rx="5" fill="#F4E9D1"/>
+    <rect x="229" y="31" width="88" height="66" rx="4" fill="#F0D98F" transform="rotate(-3 229 31)"/>
+    <rect x="330" y="26" width="104" height="71" rx="4" fill="#E8E7F5" transform="rotate(2 330 26)"/>
+    <rect x="448" y="31" width="91" height="64" rx="4" fill="#E8D6C5" transform="rotate(-2 448 31)"/>
+    <rect x="553" y="26" width="99" height="72" rx="4" fill="#EFE1A9" transform="rotate(2 553 26)"/>
+    <rect x="665" y="29" width="162" height="68" rx="5" fill="#E9E8F4"/>
+    <rect x="31" y="113" width="192" height="64" rx="5" fill="#E8E7F5"/>
+    <rect x="641" y="113" width="187" height="64" rx="5" fill="#F1E5CB"/>
+  </g>
+  <g font-family="Trebuchet MS, Arial, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="123" y="55" fill="#29314B" font-size="15">Dream Big,</text>
+    <text x="123" y="76" fill="#6C3D9D" font-size="15">Code Bigger</text>
+    <text x="273" y="60" fill="#35405D" font-size="13" transform="rotate(-3 273 60)">Learn DSA</text>
+    <path d="m248 76 17 7 28-2" stroke="#C49344" stroke-width="2" stroke-linecap="round"/>
+    <text x="382" y="57" fill="#32415E" font-size="12" transform="rotate(2 382 57)">Build Projects</text>
+    <path d="M359 73h45" stroke="#8696BD" stroke-width="2" stroke-linecap="round"/>
+    <text x="493" y="67" fill="#633F83" font-size="12" transform="rotate(-2 493 67)">Grow Your Skills</text>
+    <text x="602" y="59" fill="#38415A" font-size="9" transform="rotate(2 602 59)">Get Your Dream Job</text>
+    <path d="m571 75 13-6 14 5 18-9" stroke="#B4873B" stroke-width="2" stroke-linecap="round"/>
+    <text x="746" y="56" fill="#423459" font-size="13">Developer</text>
+    <text x="746" y="76" fill="#7B4B9D" font-size="13">Loading...</text>
+    <text x="127" y="141" fill="#39415C" font-size="12">Dream. Code. Build.</text>
+    <text x="127" y="161" fill="#6D4D9A" font-size="12">Repeat.</text>
+    <text x="734" y="151" fill="#3E3D56" font-size="13">Eat Code Sleep Repeat</text>
+  </g>
+  <path d="M55 86h134" stroke="#D09B45" stroke-width="3" stroke-linecap="round"/>
+  <path d="M56 167h126" stroke="#A084C6" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Desk monitor and code -->
+  <g filter="url(#softShadow)">
+    <rect x="47" y="203" width="250" height="159" rx="12" fill="#20253A" stroke="#7882A2" stroke-width="3"/>
+    <rect x="58" y="214" width="228" height="137" rx="6" fill="url(#screen)"/>
+    <path d="M72 230h201" stroke="#7884A2" stroke-opacity=".48"/>
+    <circle cx="70" cy="223" r="2" fill="#EC827F"/>
+    <circle cx="78" cy="223" r="2" fill="#F1C26B"/>
+    <circle cx="86" cy="223" r="2" fill="#72C79C"/>
+    <g font-family="monospace" font-size="9">
+      <text x="73" y="244" fill="#9EAECC">01</text>
+      <text x="93" y="244" fill="#B995F5">const</text>
+      <text x="124" y="244" fill="#E3E8F4"> dream =</text>
+      <text x="178" y="244" fill="#E7C173"> &quot;build&quot;;</text>
+      <text x="73" y="261" fill="#9EAECC">02</text>
+      <text x="93" y="261" fill="#8CC9F4">function</text>
+      <text x="143" y="261" fill="#E3E8F4"> create()</text>
+      <text x="73" y="278" fill="#9EAECC">03</text>
+      <text x="105" y="278" fill="#B995F5">return</text>
+      <text x="143" y="278" fill="#E7C173"> &quot;something</text>
+      <text x="143" y="291" fill="#E7C173"> meaningful&quot;;</text>
+      <text x="73" y="308" fill="#9EAECC">04</text>
+      <text x="93" y="308" fill="#8CC9F4">while</text>
+      <text x="123" y="308" fill="#E3E8F4"> (curious) {</text>
+      <text x="73" y="325" fill="#9EAECC">05</text>
+      <text x="105" y="325" fill="#7FD4B2">learn</text>
+      <text x="132" y="325" fill="#E3E8F4">.build().repeat();</text>
+      <text x="73" y="342" fill="#9EAECC">06</text>
+      <text x="93" y="342" fill="#E3E8F4">}</text>
+    </g>
+    <path d="M148 363v24m49-24v24m-69 1h91" stroke="#8690AB" stroke-width="5" stroke-linecap="round"/>
+    <path d="M125 388h94" stroke="#BBC2D1" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Books, plant and desk lamp -->
+  <g stroke-linejoin="round">
+    <path d="M35 400h75v27H35z" fill="#4B6D8F" stroke="#21334E" stroke-width="2"/>
+    <path d="M35 400h75v7H35z" fill="#93B7D1"/>
+    <text x="72" y="420" fill="#F3EBD7" font-family="Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">DSA</text>
+    <path d="M42 371h68v26H42z" fill="#9A5E56" stroke="#3B3144" stroke-width="2"/>
+    <path d="M42 371h68v6H42z" fill="#E0A27E"/>
+    <text x="76" y="390" fill="#FFF1D8" font-family="Arial, sans-serif" font-size="10" font-weight="700" text-anchor="middle">C++</text>
+    <path d="M48 344h62v24H48z" fill="#7965A1" stroke="#3B3144" stroke-width="2"/>
+    <path d="M48 344h62v5H48z" fill="#B6A3DE"/>
+    <text x="79" y="361" fill="#FFF" font-family="Arial, sans-serif" font-size="8" font-weight="700" text-anchor="middle">SYSTEM DESIGN</text>
+    <path d="M54 322h56v19H54z" fill="#BC8553" stroke="#3B3144" stroke-width="2"/>
+    <text x="82" y="335" fill="#FFF6E7" font-family="Arial, sans-serif" font-size="7" font-weight="700" text-anchor="middle">WEB DEV</text>
+  </g>
+  <g stroke="#26364D" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="M794 370v54"/>
+    <path d="M794 380c-24-11-28-30-13-41 19 6 24 20 13 41Z" fill="#65A887"/>
+    <path d="M794 367c6-23 23-30 36-18 0 19-13 28-36 18Z" fill="#76B28E"/>
+    <path d="M793 387c-23-1-34 11-27 28 17 5 29-5 27-28Z" fill="#4E927A"/>
+    <path d="M781 421h28l-4 23h-20z" fill="#C68B65"/>
+    <path d="M777 421h36" stroke="#F0C28A" stroke-width="4"/>
+  </g>
+  <g stroke="#38405C" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M321 375v47"/>
+    <path d="M321 377c-27-3-39-22-29-40 23-3 37 12 29 40Z" fill="#E5B958"/>
+    <path d="M319 375c8-24 27-31 42-16-3 22-18 30-42 16Z" fill="#F0C970"/>
+    <path d="m293 338 19-18 34 8-20 21z" fill="#E8C06F"/>
+    <path d="M284 422h74"/>
+  </g>
+  <path d="M29 435h803v96H29z" fill="url(#desk)" stroke="#302C42" stroke-width="4"/>
+  <path d="M32 438h797" stroke="#E5B786" stroke-opacity=".7" stroke-width="3"/>
+  <path d="M76 531v52m710-52v52" stroke="#29283D" stroke-width="15"/>
+  <path d="M37 584h792" stroke="#9D82B8" stroke-opacity=".25" stroke-width="4"/>
+
+  <!-- Cozy chair -->
+  <path d="M342 224c0-47 34-80 81-80h87c51 0 83 36 83 82v171H342V224Z" fill="#292744" stroke="#7264A1" stroke-width="4"/>
+  <path d="M359 228c0-35 26-61 63-61h89c38 0 65 26 65 62v137H359V228Z" fill="#33304F" stroke="#8A78BC" stroke-opacity=".68" stroke-width="3"/>
+  <path d="M385 192c31 14 74 14 112 0m-124 169h192" stroke="#A696CE" stroke-opacity=".3" stroke-width="3"/>
+  <path d="M469 395v29m-49 1h99m-87 0-22 12m97-12 21 12" stroke="#3E3D5A" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="411" cy="438" r="7" fill="#2D304A"/>
+  <circle cx="516" cy="438" r="7" fill="#2D304A"/>
+
+  <!-- Fictional anime developer -->
+  <g stroke="#171A28" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M353 414c5-67 35-107 96-115l58 6c57 8 81 49 83 109l-18 31H369l-16-31Z" fill="url(#hoodie)" stroke-width="5"/>
+    <path d="M397 313c16 18 35 28 56 28 21 0 39-10 55-28l-11-23h-90z" fill="#101726" stroke="#525878" stroke-width="3"/>
+    <path d="M435 271h62v59c-12 15-49 15-62 0v-59Z" fill="url(#skin)" stroke-width="4"/>
+    <path d="M410 310c12 20 29 30 47 30 19 0 36-10 48-30l-18-11h-59z" fill="#161A2A" stroke="#67637C" stroke-width="3"/>
+    <path d="M404 198c0-48 24-77 65-77 43 0 69 31 69 79v33c0 49-27 80-69 80-40 0-65-31-65-80v-35Z" fill="url(#skin)" stroke-width="4"/>
+    <path d="M397 218c-10-25-10-71 6-101 14-26 39-42 69-42 31 0 60 17 73 47 10 23 7 51 0 72-12-10-19-24-21-41-10 14-25 23-48 28-22 5-48 3-71-7l-8 44Z" fill="url(#hair)" stroke-width="5"/>
+    <path d="M405 151c15-37 47-55 82-49 12 2 21 7 29 15-22-5-42 2-59 17 19-2 35 4 47 15-28 20-67 26-104 18l5-16Z" fill="#47506A" stroke="#242A3B" stroke-width="3"/>
+    <path d="m403 149-22-29 37 12-8-35 32 28m31-27 7-35 21 33m11-21 27 3-23 19" fill="url(#hair)" stroke-width="5"/>
+    <path d="M402 221c-14-6-21 2-19 17 2 12 10 18 23 15m148-32c14-6 21 2 19 17-2 12-10 18-23 15" fill="url(#skin)" stroke-width="4"/>
+    <path d="M419 216c9-8 21-9 30-2m42 0c9-7 21-6 30 2" stroke="#292537" stroke-width="5"/>
+    <path d="M418 230c10-8 23-8 33 0-2 11-8 17-17 17-9 0-14-6-16-17Z" fill="#FFF8EE" stroke-width="2"/>
+    <ellipse cx="435" cy="237" rx="5" ry="8" fill="#3E7EA6" stroke="none"/>
+    <circle cx="437" cy="234" r="2.4" fill="#FFFFFF" stroke="none"/>
+    <path d="M480 230c10-8 23-8 33 0-2 11-8 17-17 17-9 0-14-6-16-17Z" fill="#FFF8EE" stroke-width="2"/>
+    <ellipse cx="497" cy="237" rx="5" ry="8" fill="#3E7EA6" stroke="none"/>
+    <circle cx="499" cy="234" r="2.4" fill="#FFFFFF" stroke="none"/>
+    <path d="M463 239c-2 11-5 20-1 24" stroke="#C77C6B" stroke-width="3"/>
+    <path d="M450 272c10 9 23 9 34 0" stroke="#A85661" stroke-width="3"/>
+    <path d="M422 258c4 3 8 4 12 3m71-3c4 1 8 0 12-3" stroke="#E69282" stroke-opacity=".8" stroke-width="3"/>
+
+    <!-- Hoodie folds, drawstrings and coding emblem -->
+    <path d="M375 345c19 10 36 23 49 42m125-42c-19 10-36 23-49 42" stroke="#626A87" stroke-width="3"/>
+    <path d="M451 341v47m0-31 13 13m-13-13-11 13" stroke="#B6B7CC" stroke-width="3"/>
+    <rect x="432" y="365" width="50" height="25" rx="7" fill="#242A40" stroke="#7780A0" stroke-width="2"/>
+    <text x="457" y="382" fill="#F0E7FF" font-family="monospace" font-size="13" font-weight="700" text-anchor="middle" stroke="none">&lt;/&gt;</text>
+
+    <!-- Thoughtful hand and typing hand -->
+    <path d="M373 351c-22-9-33-4-37 7-4 11 5 19 17 23l24 8 21-28-25-10Z" fill="#171B2D" stroke-width="4"/>
+    <path d="M365 366c12-12 22-26 29-43 5-12 17-18 24-11 5 5 2 12-2 20 8-14 19-18 26-12 6 5 3 13-4 23 10-12 20-13 25-6 5 7-2 16-11 25-8 9-16 20-21 34" fill="url(#skin)" stroke-width="4"/>
+    <path d="M384 360c8-4 16-5 23-3m-31 17c10-3 19-3 27 0m84 22c14-9 23-12 37-9l24 7c10 3 13 12 7 18-5 5-14 3-23 1l-20-4c-9 7-19 11-32 13" fill="url(#skin)" stroke-width="4"/>
+    <path d="M406 402c12 4 22 3 32-2m59-5 18 4" stroke="#F6C8A8" stroke-width="3"/>
+  </g>
+
+  <!-- Desk edge in front of the character -->
+  <path d="M29 435h803v96H29z" fill="url(#desk)" stroke="#302C42" stroke-width="4"/>
+  <path d="M32 438h797" stroke="#E5B786" stroke-opacity=".7" stroke-width="3"/>
+  <path d="M76 531v52m710-52v52" stroke="#29283D" stroke-width="15"/>
+
+  <!-- RGB keyboard -->
+  <g transform="skewX(-11)">
+    <rect x="293" y="472" width="177" height="35" rx="8" fill="#171A2D" stroke="#7B72A4" stroke-width="3"/>
+    <path d="M307 482h146m-142 10h139m-133 9h126" stroke="#E56FAF" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+    <path d="M321 482v4m20-4v4m20-4v4m20-4v4m20-4v4m20-4v4m20-4v4" stroke="#71B9FF" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Laptop -->
+  <g stroke="#292B42" stroke-linejoin="round">
+    <path d="M414 373h196c7 0 12 5 12 12v97H402v-97c0-7 5-12 12-12Z" fill="url(#laptop)" stroke-width="4"/>
+    <rect x="414" y="385" width="196" height="80" rx="6" fill="#171D32" stroke="#7B83A3" stroke-width="2"/>
+    <path d="m429 403 12 7-12 7m22-1h30m-52 15 11 6-11 7m22-1h48m-6-33 10 6-10 6m19 21 9 6-9 6m19-29h29" stroke="#9BC8FF" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+    <path d="M395 482h234l22 10c4 2 2 8-3 8H384c-5 0-7-6-3-8l14-10Z" fill="#AEB3CD" stroke-width="3"/>
+    <path d="M481 485h62" stroke="#777F9C" stroke-linecap="round" stroke-width="3"/>
+    <circle cx="512" cy="379" r="2" fill="#A1A8C2" stroke="none"/>
+  </g>
+
+  <!-- Coffee mug and small desk decorations -->
+  <g stroke="#352A42" stroke-linejoin="round">
+    <path d="M700 459h51l-5 52h-41l-5-52Z" fill="#E7D5BE" stroke-width="3"/>
+    <path d="M751 470h12c14 0 15 22 0 25h-13" stroke="#E7D5BE" stroke-width="5"/>
+    <path d="M712 477h26" stroke="#9760A8" stroke-width="3"/>
+    <text x="725" y="495" fill="#513D63" font-family="monospace" font-size="10" font-weight="700" text-anchor="middle" stroke="none">&lt;/&gt;</text>
+    <path d="M671 455v-17m-8 8h16" stroke="#E5BD6E" stroke-width="3" stroke-linecap="round"/>
+    <path d="M763 450c7-8 15-8 21 0m-11-12v20" stroke="#84B8E7" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M724 452c-7-9 7-12 0-21m14 21c-7-9 7-12 0-21" stroke="#F4D39A" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Warm pin lights -->
+  <g fill="#F6CB72">
+    <circle cx="242" cy="123" r="3"/>
+    <circle cx="307" cy="143" r="2.5"/>
+    <circle cx="584" cy="116" r="3"/>
+    <circle cx="620" cy="199" r="2"/>
+    <circle cx="349" cy="187" r="2.5"/>
+  </g>
+</svg>
